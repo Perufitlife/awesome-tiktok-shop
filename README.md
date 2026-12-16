@@ -17,6 +17,7 @@ Not affiliated with TikTok. Contributions welcome — open a PR.
 - [TikTok Shop Fee Calculator](https://myecomsuite.com/tiktok-shop-fee-calculator) — Free calculator for your real take-home per order (2026 rates).
 - [TikTok Shop Profit & Margin Calculator](https://myecomsuite.com/tiktok-shop-profit-calculator) — Free: enter price + product cost (COGS) to see net profit, margin %, and your break-even price after all fees.
 - [TikTok Shop Fee Dispute Generator](https://myecomsuite.com/tiktok-shop-fee-dispute) — Free: generate a ready-to-send dispute message for TikTok Seller Support when a fee breaks the rules (refund admin fee over the $5/SKU cap, etc.).
+- [TikTok Shop Fee Calculator](https://github.com/SuanSupply/awesome-online-selling/pull/8) — Free US calculator covering the referral fee, affiliate commission, payout and profit per sale; no signup.
 
 ## Bookkeeping & reconciliation
 - [Link My Books](https://linkmybooks.com) — Paid. Automated bookkeeping with Xero/QuickBooks sync.
